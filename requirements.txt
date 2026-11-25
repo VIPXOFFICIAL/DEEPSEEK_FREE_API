@@ -1,0 +1,6 @@
+# Maintained by @VIP_X_OFFICIAL
+curl-cffi==0.8.1b9
+wasmtime
+numpy
+nodriver
+drissionpage
